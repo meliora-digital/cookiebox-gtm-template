@@ -45,5 +45,5 @@ Questions and bug reports: [GitHub Issues](../../issues) or https://cookiebox.sk
 
 ## License
 
-The template code in this repository is licensed under the Apache License 2.0, see
-[LICENSE](LICENSE). The CookieBox banner it loads from cdn.cookiebox.sk is not part of this license.
+Copyright 2026 Concinnity s.r.o. The template code in this repository is licensed under the
+Apache License 2.0, see [LICENSE](LICENSE). The CookieBox banner it loads from cdn.cookiebox.sk is not part of this license.
