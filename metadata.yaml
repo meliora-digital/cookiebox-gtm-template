@@ -2,5 +2,5 @@ homepage: "https://cookiebox.sk"
 documentation: "https://github.com/meliora-digital/cookiebox-gtm-template#readme"
 versions:
   # Latest version first. "sha" is the GitHub commit that contains this version of template.tpl.
-  - sha: 746cfce010180d04ef08b4939350d942e39151d6
+  - sha: 43c4c34153f065f1685bbd797f3ecf26dfe53f31
     changeNotes: Initial release. Google Consent Mode v2 defaults per region, restores stored consent, loads the CookieBox banner and updates consent through the template API.
